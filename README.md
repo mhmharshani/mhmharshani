@@ -16,7 +16,7 @@ Here are some ideas to get you started:
 -->
 # Hi there 👋, I'm Manuja Harshani
 
-## 🚀 About Me
+<!-- ## 🚀 About Me
 - 🌱 I’m currently learning: [Tech/Skill]
 - 💼 Working on: [Project or Goal]
 - 🎯 Goal: [Your ambition]
